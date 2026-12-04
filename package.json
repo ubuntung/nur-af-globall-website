@@ -1,0 +1,9 @@
+
+{
+  "name": "nur-af-globall-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Website build completed successfully"
+  }
+}

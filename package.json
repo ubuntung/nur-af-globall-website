@@ -4,6 +4,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "echo Website build completed successfully"
+    "build": "node build.js"
   }
 }
